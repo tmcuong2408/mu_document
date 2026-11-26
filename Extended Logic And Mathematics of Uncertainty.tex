@@ -1442,7 +1442,13 @@ headheight=15pt
 			\item $\kgdd{aX} = \kgdt{aX}$
 		\end{enumerate}
 	\end{theorem}
-	
+	\begin{proof}
+		Since $a \in \mathbb{K}$ is a single-valued constant identified with $\{a\}_u$, the set of scenario values of $a$ is the singleton $\{a\}$. By Definition 2.8 and Definition 2.9, we have:
+		\[
+		(\kgdd{aX})_s = \{a \cdot x \;:\; x \in X_s, \, a \cdot x \in \mathbb{K}\} = (\kgdt{aX})_s
+		\]
+		Applying the transfer operator yields $\kgdd{aX} = \kgdt{aX}$.
+	\end{proof}
 	\section{Weighted Uncertain Numbers}
 	
 	\begin{definition}[Weight]
